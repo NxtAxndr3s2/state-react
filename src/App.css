@@ -1,0 +1,116 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  background: lightslategray;
+  padding: 20px;
+  border-radius: 12px;
+  width: min(100%, 420px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ruleta-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.ruleta {
+  font-size: 60px;
+  transition: transform 1.5s ease;
+}
+
+.spin {
+  transform: rotate(1080deg);
+}
+
+.resultado {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.timer {
+  font-size: 22px;
+  font-weight: bold;
+  color: #dc2626;
+}
+
+.progreso {
+  width: 100%;
+  max-width: 400px;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.barra {
+  height: 100%;
+  background: #22c55e;
+  transition: width 0.5s;
+}
+
+.lista-estudiantes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 500px;
+  justify-content: center;
+}
+
+.lista-estudiantes span {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #052463;
+  font-size: 12px;
+}
+
+.participado {
+  background: #22c55e;
+  color: white;
+}
+
+.proyector {
+  font-size: 1.4rem;
+}
+
+.historial {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.historial ul {
+  list-style: none;
+  padding: 0;
+}
+
+.historial li {
+  background: #0a1016;
+  margin-bottom: 6px;
+  padding: 8px;
+  border-radius: 6px;
+}
